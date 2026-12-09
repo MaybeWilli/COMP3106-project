@@ -96,7 +96,7 @@ for party in (0, 1):
     denominator = 2 * true_positives + false_positives + false_negatives
     scores.append(2 * true_positives / denominator if denominator else 0.0)
 print(
-    f"2026 provisional holdout ({len(pairs)}/{len(holdout)} labeled): "
+    f"2026 holdout ({len(pairs)}/{len(holdout)} labeled): "
     f"R F1={scores[0]:.3f}, D F1={scores[1]:.3f}, macro F1={mean(scores):.3f}"
 )
 
